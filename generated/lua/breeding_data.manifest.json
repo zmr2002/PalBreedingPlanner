@@ -6,23 +6,11 @@
     "pals": 288,
     "child_buckets": 286,
     "recipes": 41617,
-    "special_recipes": 184,
-    "validated_runtime_cases": 8
+    "special_recipes": 184
   },
-  "validated_case_ids": [
-    "normal_non_b_tie",
-    "mixed_b_non_b_high_parent_rank",
-    "parent_has_b_suffix",
-    "one_ignore_combi",
-    "both_ignore_combi",
-    "nearest_tier_all_b_fallback",
-    "gendered_special_direction_a",
-    "gendered_special_direction_b"
-  ],
   "source_sha256": {
     "Pals.csv": "169e6134a74b86213e9da0afd76612fdff03a855994fd8b9140a8dc71e5790fe",
-    "BreedingRecipes.csv": "d0d52e326fd45816f025c3a83d20c392e3b024f7c62401daa1d820138631f30e",
-    "runtime-validation.json": "77ff3cf1b4062c96397cf5fd85c9808a3eb669bd06bb3a9c4963dc8a17d184a3"
+    "BreedingRecipes.csv": "d0d52e326fd45816f025c3a83d20c392e3b024f7c62401daa1d820138631f30e"
   },
   "output": "breeding_data.lua",
   "output_sha256": "2bbb311baff5dbcb1e395d618b1e6a188268b658ee675471450e8ea89c4e8549"

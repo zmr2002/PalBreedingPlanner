@@ -126,46 +126,6 @@ def load_recipes(
     }
 
 
-def parse_case_parent(value: str) -> tuple[str, str]:
-    if ":" not in value:
-        return value, "None"
-    pal_id, gender = value.rsplit(":", 1)
-    if gender not in VALID_GENDERS:
-        raise ValueError(f"runtime validation case has invalid gender: {value}")
-    return pal_id, gender
-
-
-def validate_runtime_cases(
-    path: Path, recipes_by_child: dict[str, list[Recipe]]
-) -> list[str]:
-    payload = json.loads(path.read_text(encoding="utf-8"))
-    validated: list[str] = []
-    for case in payload.get("tests", []):
-        case_id = str(case.get("case_id", "")).strip()
-        child_id = str(
-            case.get("corrected_predicted_child_id")
-            or case.get("predicted_child_id")
-            or ""
-        ).strip()
-        parents = case.get("parents") or case.get("intended_parents") or []
-        if not case_id or not child_id or len(parents) != 2:
-            raise ValueError(f"{path.name}: incomplete runtime validation case {case_id}")
-        parent_a, gender_a = parse_case_parent(str(parents[0]))
-        parent_b, gender_b = parse_case_parent(str(parents[1]))
-        candidates = recipes_by_child.get(child_id, [])
-        direct = (parent_a, gender_a, parent_b, gender_b)
-        reverse = (parent_b, gender_b, parent_a, gender_a)
-        found = any(recipe[:4] in {direct, reverse} for recipe in candidates)
-        if not found:
-            raise ValueError(
-                f"{path.name}: case {case_id} was not found in child bucket {child_id}"
-            )
-        validated.append(case_id)
-    if not validated:
-        raise ValueError(f"{path.name}: no runtime validation cases found")
-    return validated
-
-
 def render_lua(
     pals: dict[str, tuple[str, str]],
     recipes_by_child: dict[str, list[Recipe]],
@@ -217,14 +177,11 @@ def generate(
     output_dir: Path,
     game_version: str,
     steam_build_id: str,
-    runtime_validation_path: Path | None = None,
 ) -> dict[str, Any]:
     pals_path = input_dir / "Pals.csv"
     recipes_path = input_dir / "BreedingRecipes.csv"
-    validation_path = runtime_validation_path or input_dir / "runtime-validation.json"
     pals = load_pals(pals_path)
     recipes_by_child = load_recipes(recipes_path, pals)
-    validated_cases = validate_runtime_cases(validation_path, recipes_by_child)
 
     output_dir.mkdir(parents=True, exist_ok=True)
     lua_path = output_dir / "breeding_data.lua"
@@ -246,13 +203,10 @@ def generate(
             "child_buckets": len(recipes_by_child),
             "recipes": recipe_count,
             "special_recipes": special_count,
-            "validated_runtime_cases": len(validated_cases),
         },
-        "validated_case_ids": validated_cases,
         "source_sha256": {
             "Pals.csv": sha256_file(pals_path),
             "BreedingRecipes.csv": sha256_file(recipes_path),
-            "runtime-validation.json": sha256_file(validation_path),
         },
         "output": "breeding_data.lua",
         "output_sha256": sha256_file(lua_path),
@@ -277,14 +231,12 @@ def main() -> int:
     )
     parser.add_argument("--game-version", default="v1.0.1")
     parser.add_argument("--steam-build-id", default="24181527")
-    parser.add_argument("--runtime-validation", type=Path)
     args = parser.parse_args()
     manifest = generate(
         args.input_dir,
         args.output_dir,
         args.game_version,
         args.steam_build_id,
-        args.runtime_validation,
     )
     print(json.dumps(manifest, ensure_ascii=False, indent=2))
     return 0

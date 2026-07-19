@@ -5,7 +5,7 @@
   "Version": "0.1.0",
   "DebugMode": false,
   "MinRevision": 82182,
-  "Author": "REPLACE_BEFORE_RELEASE",
+  "Author": "zmr2002",
   "Dependencies": [
     "UE4SSExperimentalPW"
   ],

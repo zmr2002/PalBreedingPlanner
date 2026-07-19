@@ -10,12 +10,9 @@
 /data/generated/
 /data/candidate/
 
-# Python caches and test caches
+# Python caches
 __pycache__/
 *.py[cod]
-.pytest_cache/
-.coverage
-htmlcov/
 
 # Unreal generated state and packaging outputs
 **/Saved/

@@ -4,12 +4,10 @@
 
 按 `F8` 打开查询界面，选择目标帕鲁后即可查看能够配出它的双亲组合。帕鲁名称会跟随游戏语言显示。
 
-## 支持版本
+## Requirements
 
 - Palworld v1.0.1
-- Steam Build 24181527
-- Mod 版本 0.1.0
-- 需要 Workshop 版 UE4SS
+- Workshop version of UE4SS
 
 ## 下载
 

@@ -1,0 +1,62 @@
+﻿{
+    "schema_version":  1,
+    "asset_root":  "Content/Mods/BreedingPlanner",
+    "asset_count":  11,
+    "assets":  [
+                   {
+                       "path":  "Content/Mods/BreedingPlanner/DT_BreedingPlannerPals.uasset",
+                       "bytes":  136575,
+                       "sha256":  "de56ede075912fcf34147bf1fa26fb847651823eea8ad8ec600a42259e4b8481"
+                   },
+                   {
+                       "path":  "Content/Mods/BreedingPlanner/DT_BreedingPlannerRecipeBuckets.uasset",
+                       "bytes":  1764167,
+                       "sha256":  "c04bbaf7612b702928b740191adbce297f76dbe8c86152ccda0ce51d8135ec21"
+                   },
+                   {
+                       "path":  "Content/Mods/BreedingPlanner/DT_BreedingPlannerRecipes.uasset",
+                       "bytes":  9592899,
+                       "sha256":  "3146a144ccb1e922ff8f4f9dff108b6d4677f34751d58bc000ca0e4e78cc3090"
+                   },
+                   {
+                       "path":  "Content/Mods/BreedingPlanner/ModActor.uasset",
+                       "bytes":  135308,
+                       "sha256":  "b1beaf69f0febe65315a9ecbb51b2d00dcfb04ee7513bdffabbfb0557822620f"
+                   },
+                   {
+                       "path":  "Content/Mods/BreedingPlanner/PAL_BreedingPlanner.uasset",
+                       "bytes":  6399,
+                       "sha256":  "b56eae2a6f1ac96fa81154c153746b3ba46cdf30da5245641d13e47522a39a1e"
+                   },
+                   {
+                       "path":  "Content/Mods/BreedingPlanner/ST_BreedingPlannerPal.uasset",
+                       "bytes":  5603,
+                       "sha256":  "518aa7fe080a2fb15fa708551a8117aaa6e6bb3f617a0a67b7d5b324d5dead5c"
+                   },
+                   {
+                       "path":  "Content/Mods/BreedingPlanner/ST_BreedingPlannerRecipe.uasset",
+                       "bytes":  8278,
+                       "sha256":  "b31bdd2600919308b94c5b5995f679f397a8afd7b645f6698b7faec1723e352f"
+                   },
+                   {
+                       "path":  "Content/Mods/BreedingPlanner/ST_BreedingPlannerRecipeBucket.uasset",
+                       "bytes":  4769,
+                       "sha256":  "cae75e71d2bbcd4d87ad40b91ca019a6e0d4686e41fbdf3c98a7378bd54d5292"
+                   },
+                   {
+                       "path":  "Content/Mods/BreedingPlanner/WBP_BreedingPlanner.uasset",
+                       "bytes":  225375,
+                       "sha256":  "c7e3a68e9f38eeff75ac40047b3f49d842bb6f8f1d444a8847df0a55e19865bb"
+                   },
+                   {
+                       "path":  "Content/Mods/BreedingPlanner/WBP_BreedingPlannerPalRow.uasset",
+                       "bytes":  82357,
+                       "sha256":  "cd8b2d76f86a3fb80a4a346bbabc23f2d0db59e6d279ce0cebcd2bf5a99ad273"
+                   },
+                   {
+                       "path":  "Content/Mods/BreedingPlanner/WBP_BreedingPlannerRecipeRow.uasset",
+                       "bytes":  48564,
+                       "sha256":  "12c2707d5ae23a94052c48a73c0027f9d90b20609905a75b595225d2e559f8a6"
+                   }
+               ]
+}

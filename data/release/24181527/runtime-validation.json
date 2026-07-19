@@ -1,0 +1,78 @@
+{
+  "game_version": "v1.0.1",
+  "steam_build_id": "24181527",
+  "rule_source": "https://www.lodenhu.com/post/mating-algorithm-formula-derived-through-reverse-derivation-accuracy-not-guaranteed",
+  "summary": {
+    "planned_cases_complete": 8,
+    "valid_results": 8,
+    "passed_without_rule_change": 7,
+    "passed_after_verified_rule_correction": 1,
+    "invalid_due_to_test_instruction_name_mapping": 1,
+    "unresolved_required_retests": 0,
+    "v1_formula_status": "validated_for_build_24181527"
+  },
+  "tests": [
+    {
+      "case_id": "normal_non_b_tie",
+      "parents": ["PinkCat", "SheepBall"],
+      "predicted_child_id": "DreamDemon",
+      "observed_game_display_name": "魅魔",
+      "result": "pass_pending_localization_id_confirmation"
+    },
+    {
+      "case_id": "mixed_b_non_b_high_parent_rank",
+      "parents": ["BlueDragon", "PinkCat"],
+      "predicted_child_id": "LazyCatfish",
+      "observed_game_display_name": "趴趴鲶",
+      "result": "pass"
+    },
+    {
+      "case_id": "parent_has_b_suffix",
+      "parents": ["BluePlatypus", "BluePlatypus_Fire"],
+      "predicted_child_id": "JellyfishFairy",
+      "observed_game_display_name": "海月仙",
+      "result": "pass"
+    },
+    {
+      "case_id": "one_ignore_combi",
+      "parents": ["Carbunclo", "MimicDog"],
+      "predicted_child_id": "SmallYeti",
+      "observed_game_display_name": "雪墩墩",
+      "result": "pass"
+    },
+    {
+      "case_id": "both_ignore_combi",
+      "parents": ["ElecPanda", "MimicDog"],
+      "article_predicted_child_id": "BlueberryFairy",
+      "corrected_predicted_child_id": "SakuraSaurus",
+      "observed_game_display_name": "连理龙",
+      "result": "pass_after_verified_rule_correction",
+      "conclusion": "An exact-target non-B child is not excluded when both parents have IgnoreCombi=true."
+    },
+    {
+      "case_id": "nearest_tier_all_b_fallback",
+      "intended_parents": ["CaptainPenguin", "SamuraiDog"],
+      "incorrect_display_names_in_test_instruction": ["君王美露帕", "汪宗师"],
+      "correct_display_names": ["企丸王", "宗铭丸"],
+      "invalid_attempt_observed_game_display_name": "碧海龙",
+      "corrected_test_observed_game_display_name": "莉欧莉涅",
+      "predicted_child_id": "ClioneTwins",
+      "result": "pass_after_corrected_parent_name_retest",
+      "retest_required": false
+    },
+    {
+      "case_id": "gendered_special_direction_a",
+      "parents": ["CatMage:Male", "FoxMage:Female"],
+      "predicted_child_id": "FoxMage_Dark",
+      "observed_game_display_name": "幽巫狐",
+      "result": "pass"
+    },
+    {
+      "case_id": "gendered_special_direction_b",
+      "parents": ["CatMage:Female", "FoxMage:Male"],
+      "predicted_child_id": "CatMage_Fire",
+      "observed_game_display_name": "炽巫猫",
+      "result": "pass"
+    }
+  ]
+}

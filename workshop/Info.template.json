@@ -1,0 +1,31 @@
+{
+  "ModName": "Pal Breeding Planner",
+  "PackageName": "BreedingPlanner",
+  "Thumbnail": "thumbnail.png",
+  "Version": "0.1.0",
+  "DebugMode": false,
+  "MinRevision": 82182,
+  "Author": "REPLACE_BEFORE_RELEASE",
+  "Dependencies": [
+    "UE4SSExperimentalPW"
+  ],
+  "Tags": [
+    "UE4SS",
+    "User Interface",
+    "Utilities"
+  ],
+  "InstallRule": [
+    {
+      "Type": "LogicMods",
+      "Targets": [
+        "./LogicMods/"
+      ]
+    },
+    {
+      "Type": "Lua",
+      "Targets": [
+        "./Scripts"
+      ]
+    }
+  ]
+}

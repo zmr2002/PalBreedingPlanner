@@ -1,0 +1,68 @@
+# Local dependencies and third-party tools
+/modding/
+/tools/
+/local/
+/package-template/
+
+# Game-derived local source exports and rebuildable working data
+/data-source/
+/data/intermediate/
+/data/generated/
+/data/candidate/
+
+# Python caches and test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Unreal generated state and packaging outputs
+**/Saved/
+**/Intermediate/
+**/Binaries/
+**/DerivedDataCache/
+/Windows/
+/Build/
+/build/
+/StagedBuilds/
+/artifacts/
+/dist/
+
+# Steam Workshop local/private metadata
+**/.workshop.json
+**/steam_appid.txt
+
+# Third-party binaries and distributable build products
+*.exe
+*.dll
+*.pdb
+*.zip
+*.7z
+*.pak
+*.ucas
+*.utoc
+
+# Logs, crash data and temporary files
+*.log
+*.dmp
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# Local secrets and machine-specific configuration
+.env
+.env.*
+!.env.example
+*.local.json
+*.local.ps1
+
+# IDE and OS metadata
+.vs/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,11 @@
+{
+  "valid": true,
+  "source_recipe_rows": 41617,
+  "child_buckets": 286,
+  "encoded_recipe_rows": 41617,
+  "field_separator": "|",
+  "recipe_separator": ";",
+  "maximum_recipes_in_one_bucket": 1000,
+  "maximum_encoded_characters_in_one_bucket": 42252,
+  "duplicate_encoded_recipes": 0
+}

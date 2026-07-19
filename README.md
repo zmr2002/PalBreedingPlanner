@@ -1,20 +1,20 @@
 # Pal Breeding Planner
 
-《幻兽帕鲁》游戏内配种反查 Mod。
+An in-game breeding lookup mod for Palworld.
 
-按 `F8` 打开查询界面，选择目标帕鲁后即可查看能够配出它的双亲组合。帕鲁名称会跟随游戏语言显示。
+Press `F8` to open the interface. Select a target Pal to view all parent combinations that can produce it. Pal names follow the current game language.
 
 ## Requirements
 
 - Palworld v1.0.1
 - Workshop version of UE4SS
 
-## 下载
+## Download
 
-[Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3767920270)
+[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3767920270)
 
-## 后续计划
+## Future Plans
 
-- 增加目标帕鲁和配种结果的筛选、排序。
-- 优先显示玩家已有帕鲁能够完成的方案。
-- 支持二级、三级配种路线。
+- Add filtering and sorting for target Pals and breeding results.
+- Prioritize combinations that use Pals already owned by the player.
+- Support two- and three-generation breeding routes.

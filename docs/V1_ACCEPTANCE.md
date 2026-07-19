@@ -27,9 +27,12 @@
 - 关闭面板后鼠标状态和游戏输入恢复正常。
 - 运行日志未发现 BreedingPlanner 错误。
 - 单人游戏测试未发现存档或服务器状态变更。
+- Workshop 隐藏项目可正常订阅、下载和安装。
+- 官方 Mod Loader 正确安装 LogicMod 与 Lua 文件并启用 `BreedingPlanner`。
+- Workshop 安装后的文件哈希与本地验收版本一致。
+- Workshop 安装版本在游戏内可正常打开和查询。
 
 ## 发布前仍需验证
 
-- 从 Workshop 隐藏项目订阅后的全新安装流程。
 - 联机客户端中的本地界面与查询行为。
 - 后续 Palworld 更新后的数据与加载兼容性。
